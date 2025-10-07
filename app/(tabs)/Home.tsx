@@ -1,25 +1,21 @@
 import React, { useState } from "react";
-import { ActivityIndicator, StyleSheet } from "react-native";
+import { StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { WebView } from "react-native-webview";
+import Home from "../../components/Home/Home";
 
 export default function TT() {
     const [loading, setLoading] = useState(true);
 
     return (
         <SafeAreaView style={styles.container}>
-            {loading && (
+            {/* {loading && (
                 <ActivityIndicator
                     style={StyleSheet.absoluteFill}
                     size="large"
                     color="blue"
                 />
-            )}
-            <WebView
-                source={{ uri: "https://www.lycamobile.co.uk/en/" }}
-                onLoadEnd={() => setLoading(false)}
-                style={{ flex: 1 }}
-            />
+            )} */}
+            <Home />
         </SafeAreaView >
     );
 }
